@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f5">
+  <meta name="description" content="CarlJings 的个人服务导航，快速访问应用、学习空间、博客与管理工具。">
+  <title>CarlJings · 服务导航</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#services">跳至服务目录</a>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="brand" aria-label="CarlJings 服务导航">
+        <span class="brand-mark" aria-hidden="true">CJ</span>
+        <span class="brand-name">CarlJings<span class="brand-description">个人服务导航</span></span>
+      </div>
+      <nav class="header-nav" aria-label="页面导航">
+        <a href="#services">全部服务</a>
+        <a href="#open-source">开源项目</a>
+        <a href="#more">接口与服务</a>
+        <a class="header-gh" href="https://github.com/carljings" target="_blank" rel="noopener noreferrer" title="关注 GitHub @carljings">
+          <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+          <span>关注 GitHub</span>
+        </a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="intro" aria-labelledby="page-title">
+        <div class="intro-copy">
+          <h1 id="page-title">常用服务，<span>一处直达。</span></h1>
+          <p>应用、学习与个人空间，都在这里。</p>
+        </div>
+        <div class="search-box" data-enhanced hidden>
+          <label for="service-search">查找服务</label>
+          <div class="search-input-wrap">
+            <input id="service-search" type="search" placeholder="名称、用途或关键词" autocomplete="off" spellcheck="false" aria-controls="service-grid">
+            <kbd aria-hidden="true">/</kbd>
+          </div>
+        </div>
+      </section>
+
+      <section class="directory" id="services" aria-label="服务目录">
+        <div class="directory-toolbar">
+          <div class="filters" role="group" aria-label="按类别筛选" data-enhanced hidden>
+            <button type="button" data-filter="all" aria-pressed="true">所有</button>
+            <button type="button" data-filter="应用" aria-pressed="false">应用</button>
+            <button type="button" data-filter="学习" aria-pressed="false">学习</button>
+            <button type="button" data-filter="个人" aria-pressed="false">个人</button>
+            <button type="button" data-filter="管理" aria-pressed="false">管理</button>
+            <button type="button" data-filter="开源" aria-pressed="false">开源</button>
+          </div>
+          <p class="result-count" id="result-count" role="status" aria-live="polite">24 个入口</p>
+        </div>
+
+        <div class="service-grid" id="service-grid">
+          <a class="service-card" href="https://carljings.top/" target="_blank" rel="noopener noreferrer" data-category="应用" data-search="BAD球友前端 前端 用户端 BAD球友 羽毛球 球友 运动 badminton ymq 主站 首页">
+            <div class="card-top"><span class="service-mark" aria-hidden="true">BAD</span><span class="card-category">应用</span><span class="open-arrow" aria-hidden="true">↗</span></div>
+            <div class="card-copy"><h2>BAD球友前端</h2><p>约一场球，遇见同好。</p></div>
+            <span class="card-path">carljings.top</span>
+          </a>
+
+          <a class="service-card" href="https://carljings.top/admin/index" target="_blank" rel="noopener noreferrer" data-category="管理" data-search="BAD球友后端管理 后端 后台 管理后台 BAD 球友 admin ymq 业务管理">
+            <div class="card-top"><span class="service-mark" aria-hidden="true">AD</span><span class="card-category">管理</span><span class="open-arrow" aria-hidden="true">↗</span></div>
+            <div class="card-copy"><h2>BAD球友后端管理 <span class="access-label">登录访问</span></h2><p>BAD球友的业务管理入口。</p></div>
+            <span class="card-path">/admin/index</span>
+          </a>
+
+          <a class="service-card" href="https://carljings.top/ip-check/" target="_blank" rel="noopener noreferrer" data-service-id="ip-check" data-category="应用" data-search="IP 地区对照 GeoIP 归属 国家 香港 美国 混标 出口 代理 Cursor Claude 网络 检测">
+            <div class="card-top"><span class="service-mark" aria-hidden="true">IP</span><span class="card-category">应用</span><span class="open-arrow" aria-hidden="true">↗</span></div>
+            <div class="card-copy"><h2>IP 地区对照</h2><p>多库对照，同一个 IP 的不同地区答案。</p></div>
+            <span class="card-path">/ip-check/</span>
+          </a>
+
+          <a class="service-card" href="https://carljings.top/life-tools/" target="_blank" rel="noopener noreferrer" data-service-id="life-tools" data-category="应用" data-search="生活工具箱 MCP Skills CLI 购物 旅游 淘宝 京东 12306 外卖 咖啡 国内服务 接入清单">
+            <div class="card-top"><span class="service-mark" aria-hidden="true">LT</span><span class="card-category">应用</span><span class="open-arrow" aria-hidden="true">↗</span></div>
+            <div class="card-copy"><h2>生活工具箱</h2><p>按生活场景查找 MCP、Skills 与日常服务。</p></div>
+            <span class="card-path">/life-tools/</span>
+          </a>
+
+          <a class="service-card" href="https://carljings.top/opc/" target="_blank" rel="noopener noreferrer" data-service-id="opc" data-category="应用" data-search="OPC 总控 一人公司 内容营销 小川科普 个人软件 公司项目 智能体 任务 工作区">
+            <div class="card-top"><span class="service-mark" aria-hidden="true">OPC</span><span class="card-category">应用</span><span class="open-arrow" aria-hidden="true">↗</span></div>
+            <div class="card-copy"><h2>OPC 总控</h2><p>内容营销、个人软件与公司项目的智能体总控。</p></div>
+            <span class="card-path">/opc/ · 登录访问</span>
+          </a>
+
+          <a class="service-card" href="https://carljings.top/quota/" target="_blank" rel="noopener noreferrer" data-service-id="ai-quota" data-category="应用" data-search="AI 额度面板 额度看板 配额 用量 余额 积分 Claude Opus Codex ChatGPT 反重力 Antigravity Cursor Qoder MiniMax">
+            <div class="card-top"><span class="service-mark" aria-hidden="true">AI</span><span class="card-category">应用</span><span class="open-arrow" aria-hidden="true">↗</span></div>
+            <div class="card-copy"><h2>AI 额度面板</h2><p>查看各 AI 服务的额度、余额和重置时间。</p></div>
+            <span class="card-path">/quota/</span>
+          </a>
+
+
+          <!-- 1Panel 的外网地址只在此项 href 中配置。 -->
+          <a class="service-card" href="https://panel.carljings.top/" target="_blank" rel="noopener noreferrer" data-service-id="panel" data-category="管理" data-search="1Panel 面板 运维 服务器 管理 panel">
+            <div class="card-top"><span class="service-mark" aria-hidden="true">1P</span><span class="card-category">管理</span><span class="open-arrow" aria-hidden="true">↗</span></div>
+            <div class="card-copy"><h2>1Panel <span class="access-label">登录访问</span></h2><p>服务器与应用管理。</p></div>
+            <span class="card-path">panel.carljings.top</span>
+          </a>
+
+          <article class="service-card service-card-oss" data-oss="true" data-category="学习" data-search="MiniMind 大模型 LLM 学习 手册 笔记 神经网络 tokenizer 开源 github star minimind-site">
+            <div class="card-top"><span class="service-mark" aria-hidden="true">MM</span><span class="card-category">学习</span><span class="oss-badge">开源</span><span class="open-arrow" aria-hidden="true">↗</span></div>
+            <div class="card-copy"><h2><a class="card-main-link" href="https://carljings.top/minimind/" target="_blank" rel="noopener noreferrer">MiniMind</a></h2><p>从原理到实践的大模型学习手册。</p></div>
+            <div class="card-foot">
+              <span class="card-path">/minimind/</span>
+              <a class="card-repo-link" href="https://github.com/carljings/minimind-site" target="_blank" rel="noopener noreferrer" aria-label="MiniMind GitHub 开源仓库，欢迎点 Star" title="github.com/carljings/minimind-site · 点 Star 支持">
+                <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25z"/></svg>
+                <span>Star 源码</span>
+              </a>
+            </div>
+          </article>
+
+          <a class="service-card" href="https://carljings.top/earthcore/" target="_blank" rel="noopener noreferrer" data-category="应用" data-search="Earthcore 挖穿地球 游戏 放置 点击 clicker">
+            <div class="card-top"><span class="service-mark" aria-hidden="true">EC</span><span class="card-category">应用</span><span class="open-arrow" aria-hidden="true">↗</span></div>
+            <div class="card-copy"><h2>挖穿地球</h2><p>向地心出发的放置探索游戏。</p></div>
+            <span class="card-path">/earthcore/</span>
+          </a>
+
+          <a class="service-card" href="https://carljings.top/cube/" target="_blank" rel="noopener noreferrer" data-category="学习" data-search="魔方三法 魔方 三阶 Rubik cube 3D 层先法 LBL CFOP 桥式 Roux 解法 教学 科普 上帝之数">
+            <div class="card-top"><span class="service-mark mark-chinese" aria-hidden="true">魔</span><span class="card-category">学习</span><span class="open-arrow" aria-hidden="true">↗</span></div>
+            <div class="card-copy"><h2>魔方三法</h2><p>3D 分步看懂层先法、CFOP 与桥式。</p></div>
+            <span class="card-path">/cube/</span>
+          </a>
+
+          <a class="service-card" href="https://carljings.top/ai-evals/" target="_blank" rel="noopener noreferrer" data-category="学习" data-search="AI评测地图 大模型 模型 评估 基准 benchmark evals">
+            <div class="card-top"><span class="service-mark" aria-hidden="true">EV</span><span class="card-category">学习</span><span class="open-arrow" aria-hidden="true">↗</span></div>
+            <div class="card-copy"><h2>AI 评测地图</h2><p>了解模型能力与评测方法。</p></div>
+            <span class="card-path">/ai-evals/</span>
+          </a>
+
+          <a class="service-card" href="https://carljings.top/gov-llm/" target="_blank" rel="noopener noreferrer" data-service-id="gov-llm" data-category="学习" data-search="政务大模型部署方案 政务私有化大模型 LLM vLLM 昇腾 Atlas A2 A3 DDR4 DeepSeek Qwen4 GLM-5.3 RAG 智能问数 ChatBI MCP A2A TC260-004 密评 等保 算法备案 白皮书 测算 gov-llm">
+            <div class="card-top"><span class="service-mark" aria-hidden="true">LLM</span><span class="card-category">学习</span><span class="open-arrow" aria-hidden="true">↗</span></div>
+            <div class="card-copy"><h2>政务大模型部署方案</h2><p>v5.4 交互白皮书、12 张架构图与 5 个决策测算工具。</p></div>
+            <span class="card-path">/gov-llm/</span>
+          </a>
+
+          <article class="service-card service-card-oss" data-oss="true" data-category="学习" data-search="AI全栈实战 人工智能 教学 编程 开发 课程 开源 github star ai-tutorial">
+            <div class="card-top"><span class="service-mark" aria-hidden="true">AI</span><span class="card-category">学习</span><span class="oss-badge">开源</span><span class="open-arrow" aria-hidden="true">↗</span></div>
+            <div class="card-copy"><h2><a class="card-main-link" href="https://carljings.top/ai/" target="_blank" rel="noopener noreferrer">AI 全栈实战</a></h2><p>动手构建 AI 应用的学习空间。</p></div>
+            <div class="card-foot">
+              <span class="card-path">/ai/</span>
+              <a class="card-repo-link" href="https://github.com/carljings/ai-tutorial" target="_blank" rel="noopener noreferrer" aria-label="AI 全栈实战 GitHub 开源仓库，欢迎点 Star" title="github.com/carljings/ai-tutorial · 点 Star 支持">
+                <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25z"/></svg>
+                <span>Star 源码</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="service-card service-card-oss" data-oss="true" data-category="个人" data-search="小川博客 小川的博客 文章 blog hexo 技术 记录 开源 github star hexo-blog">
+            <div class="card-top"><span class="service-mark" aria-hidden="true">CJ</span><span class="card-category">个人</span><span class="oss-badge">开源</span><span class="open-arrow" aria-hidden="true">↗</span></div>
+            <div class="card-copy"><h2><a class="card-main-link" href="https://carljings.top/blog/" target="_blank" rel="noopener noreferrer">小川的博客</a></h2><p>技术、想法与日常记录。</p></div>
+            <div class="card-foot">
+              <span class="card-path">/blog/</span>
+              <a class="card-repo-link" href="https://github.com/carljings/hexo-blog" target="_blank" rel="noopener noreferrer" aria-label="小川的博客 GitHub 开源仓库，欢迎点 Star" title="github.com/carljings/hexo-blog · 点 Star 支持">
+                <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25z"/></svg>
+                <span>Star 源码</span>
+              </a>
+            </div>
+          </article>
+
+          <a class="service-card" href="https://github.com/carljings" target="_blank" rel="noopener noreferrer" data-service-id="github" data-category="个人" data-search="GitHub carljings 小川 代码 仓库 开源 项目 源码 git star follow 关注">
+            <div class="card-top"><span class="service-mark" aria-hidden="true">GH</span><span class="card-category">个人</span><span class="open-arrow" aria-hidden="true">↗</span></div>
+            <div class="card-copy"><h2>GitHub</h2><p>代码仓库与开源项目，欢迎点 Star 爱心与关注。</p></div>
+            <span class="card-path">github.com/carljings</span>
+          </a>
+
+          <a class="service-card" href="https://carljings.top/health/" target="_blank" rel="noopener noreferrer" data-category="个人" data-search="健康档案 个人健康 health 医疗">
+            <div class="card-top"><span class="service-mark" aria-hidden="true">H</span><span class="card-category">个人</span><span class="open-arrow" aria-hidden="true">↗</span></div>
+            <div class="card-copy"><h2>健康档案 <span class="access-label">需验证</span></h2><p>个人健康信息与记录。</p></div>
+            <span class="card-path">/health/</span>
+          </a>
+
+          <article class="service-card service-card-oss" data-oss="true" data-category="学习" data-search="廉政园地 廉政学习 学习 教育 lz 开源 github star clean-governance-study">
+            <div class="card-top"><span class="service-mark mark-chinese" aria-hidden="true">廉</span><span class="card-category">学习</span><span class="oss-badge">开源</span><span class="open-arrow" aria-hidden="true">↗</span></div>
+            <div class="card-copy"><h2><a class="card-main-link" href="https://carljings.top/lz/" target="_blank" rel="noopener noreferrer">廉政学习园地</a></h2><p>廉政教育与学习资料。</p></div>
+            <div class="card-foot">
+              <span class="card-path">/lz/</span>
+              <a class="card-repo-link" href="https://github.com/carljings/clean-governance-study" target="_blank" rel="noopener noreferrer" aria-label="廉政学习园地 GitHub 开源仓库，欢迎点 Star" title="github.com/carljings/clean-governance-study · 点 Star 支持">
+                <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25z"/></svg>
+                <span>Star 源码</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="service-card service-card-oss" data-oss="true" data-category="学习" data-search="检疫员考试 检疫考试 刷题 题库 练习 quiz 开源 github star cattle-sheep-quarantine-quiz">
+            <div class="card-top"><span class="service-mark" aria-hidden="true">Q</span><span class="card-category">学习</span><span class="oss-badge">开源</span><span class="open-arrow" aria-hidden="true">↗</span></div>
+            <div class="card-copy"><h2><a class="card-main-link" href="https://carljings.top/quiz/" target="_blank" rel="noopener noreferrer">检疫员考试</a></h2><p>刷题练习，准备下一场考试。</p></div>
+            <div class="card-foot">
+              <span class="card-path">/quiz/</span>
+              <a class="card-repo-link" href="https://github.com/carljings/cattle-sheep-quarantine-quiz" target="_blank" rel="noopener noreferrer" aria-label="检疫员考试 GitHub 开源仓库，欢迎点 Star" title="github.com/carljings/cattle-sheep-quarantine-quiz · 点 Star 支持">
+                <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25z"/></svg>
+                <span>Star 源码</span>
+              </a>
+            </div>
+          </article>
+
+          <a class="service-card" href="https://carljings.top/atlas/" target="_blank" rel="noopener noreferrer" data-category="学习" data-search="全景架构总站 五合一 汇总站 政务 招采 建筑 公安 底座与智设 F10 115大系统原型 跨行业联动作战 跨站搜索 345页签 67剧本 国泰新点 张家港公安 atlas">
+            <div class="card-top"><span class="service-mark mark-chinese" aria-hidden="true">全</span><span class="card-category">学习</span><span class="open-arrow" aria-hidden="true">↗</span></div>
+            <div class="card-copy"><h2>五大支柱全景架构总站</h2><p>汇总政务/招采/建筑/公安/底座智设 115大系统原型、跨站秒搜与67个实战剧本。</p></div>
+            <span class="card-path">/atlas/</span>
+          </a>
+
+          <a class="service-card" href="https://carljings.top/epoint-gov/" target="_blank" rel="noopener noreferrer" data-category="学习" data-search="国泰新点 新点软件 智慧政务 数字政府 一网通办 一网统管 一网协同 数据要素 三库五层 高效办成一件事 12345 党政通 大模型 3.0 27大系统原型 共享交换平台 公共数据开放 公共数据登记 高质量数据集 809号令 财政一体化 金税四期 医保 不动产 epoint-gov">
+            <div class="card-top"><span class="service-mark mark-chinese" aria-hidden="true">政</span><span class="card-category">学习</span><span class="open-arrow" aria-hidden="true">↗</span></div>
+            <div class="card-copy"><h2>国泰新点数字政务图谱</h2><p>客户组织、27大原型（含共享交换/数据要素与垂管）。</p></div>
+            <span class="card-path">/epoint-gov/</span>
+          </a>
+
+          <a class="service-card" href="https://carljings.top/epoint-trade/" target="_blank" rel="noopener noreferrer" data-category="学习" data-search="国泰新点 新点软件 智慧招采 交易BG 公共资源交易 央国企招采 标桥 标证通 五个不见面 易采虹 优企E选 数字见证 围串标 电子保函 标后贷 交易大脑 25大系统原型 综合评标专家库 语音盲抽 产权竞价 框架协议 110号令 央国企司库 信用中国 中国招标投标公服 epoint-trade">
+            <div class="card-top"><span class="service-mark mark-chinese" aria-hidden="true">采</span><span class="card-category">学习</span><span class="open-arrow" aria-hidden="true">↗</span></div>
+            <div class="card-copy"><h2>国泰新点智慧招采图谱</h2><p>客户生态、25大原型（含专家盲抽/产权竞价/司库）。</p></div>
+            <span class="card-path">/epoint-trade/</span>
+          </a>
+
+          <a class="service-card" href="https://carljings.top/epoint-build/" target="_blank" rel="noopener noreferrer" data-category="学习" data-search="国泰新点 新点软件 数字建筑 建设BG 数字住建 数字建造 数字造价 CIM 房建普查 智慧燃气 城市生命线 工改3.0 BIM图审 智慧工地 智能安全帽 2024清单 量筋合一 造标云 住政通大模型 24大系统原型 保障性住房 农房自建房 绿色建筑 装配式双碳 预售资金监管 房屋养老金 Revit PKPM YJK epoint-build">
+            <div class="card-top"><span class="service-mark mark-chinese" aria-hidden="true">建</span><span class="card-category">学习</span><span class="open-arrow" aria-hidden="true">↗</span></div>
+            <div class="card-copy"><h2>国泰新点数字建筑图谱</h2><p>住建五方、24大原型（含保障房/农房/预售/养老金）。</p></div>
+            <span class="card-path">/epoint-build/</span>
+          </a>
+
+          <a class="service-card" href="https://carljings.top/zjg-police/" target="_blank" rel="noopener noreferrer" data-category="学习" data-search="张家港公安 公安架构 警种 派出所 刑侦大队 执法办案中心 信息系统 交互原型 全检全流程 日盯办 周调度 月研判 业务本体 枪弹库 电子取证 经侦资金 无人机低空 21大系统 zjg-police">
+            <div class="card-top"><span class="service-mark mark-chinese" aria-hidden="true">警</span><span class="card-category">学习</span><span class="open-arrow" aria-hidden="true">↗</span></div>
+            <div class="card-copy"><h2>张家港公安架构图谱</h2><p>警种组织、21大实战原型（含枪弹/取证/经侦/低空）。</p></div>
+            <span class="card-path">/zjg-police/</span>
+          </a>
+
+          <a class="service-card" href="https://carljings.top/epoint-platform/" target="_blank" rel="noopener noreferrer" data-category="学习" data-search="国泰新点 新点软件 数字底座 F10 框架 三码融合 EUI4.0 鸿蒙 M8.2 易构 低代码 国密电子签章 DeepSeek 行业大模型 NexBot MCP 智能设备BU 评标舱 政务一体机 案管枪弹柜 工地硬件 智慧党政 纪检大数据 应急水利 智慧园区 智能物料治理 农村产权 彩虹平台 国资穿透 碳排交易 SaaS持续运营 18大系统 epoint-platform">
+            <div class="card-top"><span class="service-mark mark-chinese" aria-hidden="true">基</span><span class="card-category">学习</span><span class="open-arrow" aria-hidden="true">↗</span></div>
+            <div class="card-copy"><h2>国泰新点底座与智设图谱</h2><p>F10三码底座、DeepSeek、智能设备BU与18大创新原型。</p></div>
+            <span class="card-path">/epoint-platform/</span>
+          </a>
+        </div>
+
+        <div class="empty-state" id="empty-state" hidden>
+          <p class="empty-title">没有找到相关服务</p>
+          <p>换个关键词，或查看所有类别。</p>
+          <button type="button" id="reset-search">清除筛选</button>
+        </div>
+      </section>
+
+      <section class="oss-banner" id="open-source" aria-labelledby="oss-banner-title">
+        <div class="oss-banner-copy">
+          <span class="oss-banner-eyebrow">
+            <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+            OPEN SOURCE · 5 个公开开源项目
+          </span>
+          <h2 id="oss-banner-title">觉得这些项目有用？欢迎去 GitHub 点 Star 爱心与关注</h2>
+          <p>上方带「开源」标记的服务均已在 GitHub 公开源码。顺手点一颗 Star / 爱心支持并关注 <strong>@carljings</strong>，持续分享 AI 教程与实用工具。</p>
+          <div class="oss-repo-chips">
+            <a href="https://github.com/carljings/minimind-site" target="_blank" rel="noopener noreferrer">minimind-site ↗</a>
+            <a href="https://github.com/carljings/ai-tutorial" target="_blank" rel="noopener noreferrer">ai-tutorial ↗</a>
+            <a href="https://github.com/carljings/hexo-blog" target="_blank" rel="noopener noreferrer">hexo-blog ↗</a>
+            <a href="https://github.com/carljings/clean-governance-study" target="_blank" rel="noopener noreferrer">clean-governance-study ↗</a>
+            <a href="https://github.com/carljings/cattle-sheep-quarantine-quiz" target="_blank" rel="noopener noreferrer">cattle-sheep-quarantine-quiz ↗</a>
+          </div>
+        </div>
+        <div class="oss-banner-actions">
+          <a class="oss-cta-btn" href="https://github.com/carljings" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            <span>关注 @carljings</span>
+          </a>
+        </div>
+      </section>
+
+      <details class="more-services" id="more">
+        <summary><span>接口与服务</span><span class="details-hint">开发接口、站点信息与内部服务</span><span class="details-toggle" aria-hidden="true">+</span></summary>
+        <div class="more-content">
+          <section class="more-group" aria-labelledby="api-title">
+            <h2 id="api-title">开发接口</h2>
+            <p class="group-note">以下为接口前缀，使用时需追加具体接口路径。</p>
+            <div class="aux-row"><span>用户端 API</span><div><a href="https://carljings.top/app-api/" target="_blank" rel="noopener noreferrer">HTTPS ↗</a><a href="http://carljings.top/app-api/" target="_blank" rel="noopener noreferrer">HTTP ↗</a></div></div>
+            <div class="aux-row"><span>管理端 API</span><div><a href="https://carljings.top/admin-api/" target="_blank" rel="noopener noreferrer">HTTPS ↗</a><a href="http://carljings.top/admin-api/" target="_blank" rel="noopener noreferrer">HTTP ↗</a></div></div>
+            <div class="aux-row"><span>后台 HTTP 入口</span><a href="http://carljings.top/admin/" target="_blank" rel="noopener noreferrer">打开 ↗</a></div>
+          </section>
+          <section class="more-group" aria-labelledby="site-title">
+            <h2 id="site-title">站点信息</h2>
+            <div class="site-links"><a href="https://carljings.top/privacy.html" target="_blank" rel="noopener noreferrer">隐私政策 ↗</a><a href="https://carljings.top/terms.html" target="_blank" rel="noopener noreferrer">服务条款 ↗</a></div>
+            <div class="aux-row"><span>网站探活 <small>服务响应检查</small></span><a href="https://carljings.top/healthz" target="_blank" rel="noopener noreferrer">healthz ↗</a></div>
+            <div class="aux-row"><span>静态文件 <small>需追加具体文件路径</small></span><a href="https://carljings.top/static/" target="_blank" rel="noopener noreferrer">/static/ ↗</a></div>
+          </section>
+          <section class="more-group internal-services" aria-labelledby="internal-title">
+            <h2 id="internal-title">内部服务</h2>
+            <p class="group-note">为网站提供支持，无独立公共网页入口。</p>
+            <dl><div><dt>Nginx</dt><dd>网站与反向代理</dd></div><div><dt>YMQ Java</dt><dd>业务后端</dd></div><div><dt>MySQL / Redis</dt><dd>数据与缓存</dd></div><div><dt>Hexo</dt><dd>博客服务</dd></div><div><dt>Docker / containerd</dt><dd>容器运行环境</dd></div><div><dt>SSH</dt><dd>服务器远程管理</dd></div></dl>
+          </section>
+        </div>
+      </details>
+    </main>
+
+    <footer class="site-footer">
+      <span>CarlJings · 服务导航</span>
+      <span><a class="footer-gh-link" href="https://github.com/carljings" target="_blank" rel="noopener noreferrer">GitHub @carljings ↗</a> · 服务链接将在新窗口打开</span>
+    </footer>
+  </div>
+</body>
+</html>
